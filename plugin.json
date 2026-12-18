@@ -1,0 +1,17 @@
+{
+  "name": "ent-shareholders-agm-pack",
+  "displayName": "Tổ chức Đại hội đồng cổ đông thường niên và bất thường",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ent-shareholders-agm-pack",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Tổ chức Đại hội đồng cổ đông thường niên và bất thường - lập kế hoạch, chốt danh sách cổ đông, gửi thư mời họp | AI Skill Pháp lý DN",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill ent-shareholders-agm-pack cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho ent-shareholders-agm-pack"
+  ]
+}
